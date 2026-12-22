@@ -1,4 +1,4 @@
-**# Salut, moi c'est CloCliClo0 👋
+# Salut, moi c'est CloCliClo0 👋
 
 **Développeur junior en alternance.** Je crée des applications web utiles au quotidien : gérer son budget, commander à plusieurs, organiser son club ou jouer en famille.
 
@@ -6,24 +6,24 @@
 
 ### ✅ En production
 
-**[GPA Finance](https://gpa-finance.fr)**
+**[GPA Finance](https://gpa-finance.fr)**<br>
 Suivre ses comptes, ses abonnements et son budget, sans obligation de connecter sa banque.
 
-**[myOrder Particulier](https://particulier.choicemyorder.fr)**
+**[myOrder Particulier](https://particulier.choicemyorder.fr)**<br>
 Lancer ou rejoindre une commande groupée en quelques secondes, sans créer de compte.
 
 ### 🧪 En recette (dernière phase de tests)
 
-**[MonClubHouse](https://monclubhouse.fr)**
-Gérer un club sportif : équipes, convocations, calendrier, résultats et discussion en direct.
+**[MonClubHouse](https://monclubhouse.fr)**<br>
+Gérer un club sportif : équipes, convocations, calendrier, résultats et discussion en direct.<br>
 [Voir le code de MonClubHouse](https://github.com/CloCliClo0/MonClubHouse)
 
-**[myOrder Pro](https://pro.choicemyorder.fr)**
+**[myOrder Pro](https://pro.choicemyorder.fr)**<br>
 La version de myOrder destinée aux professionnels.
 
 ### 🚧 En cours de développement
 
-**[Multi-Player](https://multi-player.online)**
+**[Multi-Player](https://multi-player.online)**<br>
 Des jeux de société et de cartes en famille : la télé mène la partie, chacun joue depuis son téléphone.
 
 ## Mes outils
